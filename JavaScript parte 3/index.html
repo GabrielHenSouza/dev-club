@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input placeholder="Digite  o nome do cotato">
+    <P></P>
+    <button onclick="searCh()">Procurar contanto</button>
+</body>
+
+<script>
+
+    let p = document.querySelector('p')
+    let input = document.querySelector('input')
+
+    const contacts = [
+        { Name: "Gabriel", Number: "(31)9967-8965" },
+        { Name: "maria", Number: "(22)98765-9087" },
+        { Name: "marcos", Number: "(11)9876-6789" },
+
+    ]
+
+    function searCh() {
+        
+        for (const contact of contacts) {
+            if(input.value === contact.Name){
+        p.innerHTML = `contato Encrotrando Nome:${contact.Name} tel: ${contact.Number}`
+        break
+        
+    }else{
+        p.innerHTML = 'esse numero não esta na sua lista de cotato'
+    }
+            
+        }
+        
+    }
+    
+
+
+
+    
+
+
+
+
+</script>
+
+</html>

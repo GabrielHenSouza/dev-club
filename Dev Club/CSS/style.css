@@ -1,0 +1,19 @@
+
+#titulo{
+    color: rgb(150, 6, 49);
+    font-size: 50px;
+}
+
+#paragrafo{
+    color: rgb(24, 105, 228);
+    font-size: 20px;
+    font-weight: bolder;
+
+}
+
+#botao{
+    background: green;
+}
+#outo-botao{
+    background:chocolate ;
+}
